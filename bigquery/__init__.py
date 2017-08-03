@@ -1,5 +1,6 @@
 from __future__ import absolute_import
 
+import utils.session
 from .version import __version__
 
 from .client import get_client
